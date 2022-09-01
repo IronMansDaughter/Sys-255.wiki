@@ -9,15 +9,16 @@ When completing this lab I found it to be a good refresher of some of the comman
 ***
 
 Commands to Refer Back to- 
-whoami- Command reports back the account the computer is currently using.
 
-hostname- Provides the first name/host of the user. 
+  whoami- Command reports back the account the computer is currently using.
 
-ping- This command is used to communicate with addresses and this is helpful to make sure that you can actually reach your destination.
+  hostname- Provides the first name/host of the user. 
 
-ipconfig /all- This provides the user with a variety of information such as giving a list of different addresses and general information about the computer, including its current ip address.
+  ping- This command is used to communicate with addresses and this is helpful to make sure that you can actually reach your destination.
 
-tracert- Tracert traces the route of a packet and reports back to the user the amount of hops it used and if it was successful.
+  ipconfig /all- This provides the user with a variety of information such as giving a list of different addresses and general information about the computer, including its current ip address.
+
+  tracert- Tracert traces the route of a packet and reports back to the user the amount of hops it used and if it was successful.
 
 
 
