@@ -1,9 +1,9 @@
-**Environment Setup**
+******Environment Setup******
 
 ***
 
 Weekly Reflection- 
-When completing this lab I found it to be a good refresher of some of the commands I already know. The instructions provided by Joe Eastman were clear and relatively easy to follow. We configured our firewall through pfSense and configured our windows vm. Some things I learned how to do were assigning WAN and LAN's and giving them their addresses. All pretty simple and important to keep in mind. We made new local user accounts and placed them under administrative control and then once everything was configured and put into their rightful place we were asked to ping certain addresses and make sure we set up our LAN and WAN correctly. Fortunately enough mine all worked!********
+When completing this lab I found it to be a good refresher of some of the commands I already know. The instructions provided by Joe Eastman were clear and relatively easy to follow. We configured our firewall through pfSense and configured our windows vm. Some things I learned how to do were assigning WAN and LAN's and giving them their addresses. All pretty simple and important to keep in mind. We made new local user accounts and placed them under administrative control and then once everything was configured and put into their rightful place we were asked to ping certain addresses and make sure we set up our LAN and WAN correctly. Fortunately enough mine all worked!
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 ***
