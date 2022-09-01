@@ -8,7 +8,7 @@ When completing this lab I found it to be a good refresher of some of the comman
 
 ***
 
-Commands to Refer Back to- 
+**********Commands to Refer Back to**********- 
 
   whoami- Command reports back the account the computer is currently using.
 
