@@ -1,4 +1,4 @@
-********Class Lab Summary:******** 
+********Lab Summary:******** 
 
 So far in this lab we've changed the administrator password, connected to our network, and have now rebooted/restarted the vm. Now that we restarted, I used the commands whoami and ping google.com in my terminal window and the whoami command came back correct as "ad01-janelle\administrator" and the ping was successful. The server role has now been selected accordingly and it is installing right now. The rest of the lab was used to finish setting up user accounts and then testing connectivity. Everything went well and there were no problems to work out. 
 
