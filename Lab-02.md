@@ -1,6 +1,9 @@
-********Class Lab Summary:******** So far in this lab we've changed the administrator password, connected to our network, and have now rebooted/restarted the vm. Now that we restarted, I used the commands whoami and ping google.com in my terminal window and the whoami command came back correct as "ad01-janelle\administrator" and the ping was successful. The server role has now been selected accordingly and it is installing right now. The rest of the lab was used to finish setting up user accounts and then testing connectivity. Everything went well and there were no problems to work out. 
+********Class Lab Summary:******** 
+
+So far in this lab we've changed the administrator password, connected to our network, and have now rebooted/restarted the vm. Now that we restarted, I used the commands whoami and ping google.com in my terminal window and the whoami command came back correct as "ad01-janelle\administrator" and the ping was successful. The server role has now been selected accordingly and it is installing right now. The rest of the lab was used to finish setting up user accounts and then testing connectivity. Everything went well and there were no problems to work out. 
 
 ********Commands Used:********
+
 nslookup- nslookup is the name of a program that lets an Internet server administrator or any computer user enter a host name (for example, "whatis.com") and find out the corresponding IP address or domain name system (DNS) record.
 
 whoami- Displays user, group and privileges information for the user who is currently logged on to the local system.
