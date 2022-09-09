@@ -8,4 +8,4 @@ whoami- Displays user, group and privileges information for the user who is curr
 hostname- A hostname command is used to view a computer's hostname and domain name (DNS) (Domain Name Service), and to display or set a computer's hostname or domain name.
 
 Diagram From Class Representing Our LAN and WAN Layout:
-![image](https://user-images.githubusercontent.com/90567442/189253609-c1f01f96-9c1c-4036-867e-68b003e2fb91.png)
+![image](https://user-images.githubusercontent.com/90567442/189253631-23090707-2a75-4392-b5ee-c35dfd60c2bb.png)
