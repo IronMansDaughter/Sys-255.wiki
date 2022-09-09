@@ -6,3 +6,6 @@ nslookup- nslookup is the name of a program that lets an Internet server adminis
 whoami- Displays user, group and privileges information for the user who is currently logged on to the local system.
 
 hostname- A hostname command is used to view a computer's hostname and domain name (DNS) (Domain Name Service), and to display or set a computer's hostname or domain name.
+
+Diagram From Class Representing Our LAN and WAN Layout:
+![image](https://user-images.githubusercontent.com/90567442/189253479-1708390c-bde8-44fa-8d0c-6ebb63475ba0.png)
