@@ -15,7 +15,7 @@ This mainly consisted of teaching us how to set up linux with our DNS info and t
     **history -w** - These two commands will help you successfully clear your bash history.
     **history -c**
 
-    ********Three New Linux Commands to use in the Future********
+********Three New Linux Commands to use in the Future********
 
     **chmod** - chmod is the command and system call used to change the access permissions and the special mode flags of file system objects.
 
