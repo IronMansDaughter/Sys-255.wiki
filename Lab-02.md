@@ -19,4 +19,4 @@ The Domain Name System is the naming system used to identify computers reachable
     hostname- A hostname command is used to view a computer's hostname and domain name (DNS) (Domain Name Service), and to display or set a computer's hostname or domain name.
 
 ********Diagram From Class Representing Our LAN and WAN Layout:********
-![image](https://user-images.githubusercontent.com/90567442/189253631-23090707-2a75-4392-b5ee-c35dfd60c2bb.png)
+![image](https://user-images.githubusercontent.com/90567442/190527278-e743f293-edd6-4563-83f4-88b97a7d85d2.png)
