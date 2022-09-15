@@ -22,3 +22,7 @@ This mainly consisted of teaching us how to set up linux with our DNS info and t
     **netstat** - netstat is a command-line network utility that displays network connections for Transmission Control Protocol, routing tables, and a number of network interface and network protocol statistics. netstat stands for Network statistics
 
     **netcat** - netcat is a computer networking utility for reading from and writing to network connections using TCP or UDP.
+
+********Diagram of LAN and WAN Layout:********
+![image](https://user-images.githubusercontent.com/90567442/190527658-10a69619-2f55-48c7-8287-806259bb6167.png)
+
