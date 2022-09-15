@@ -24,5 +24,6 @@ This mainly consisted of teaching us how to set up linux with our DNS info and t
     **netcat** - netcat is a computer networking utility for reading from and writing to network connections using TCP or UDP.
 
 ********Diagram of LAN and WAN Layout:********
+
 ![image](https://user-images.githubusercontent.com/90567442/190527658-10a69619-2f55-48c7-8287-806259bb6167.png)
 
