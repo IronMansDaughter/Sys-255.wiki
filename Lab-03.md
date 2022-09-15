@@ -4,21 +4,21 @@ This mainly consisted of teaching us how to set up linux with our DNS info and t
 
 ********Commands Used Within the Lab:********
 
-**sudo** - Gives the user privileged access and allows them to have the power to do stuff that the regular account wouldn't.
+    **sudo** - Gives the user privileged access and allows them to have the power to do stuff that the regular account wouldn't.
 
-**groups** - Shows the groups your user has been assigned to.
+    **groups** - Shows the groups your user has been assigned to.
 
-**ssh** - Allows remote access into another one of your boxes. To use simply type, "ssh" and then the address of the box you're trying to reach, so an example would be, "ssh janelle@dhcp01-janelle". It'll then prompt you for your password for the box you're trying to reach, once you enter that you should now have remote access. 
+    **ssh** - Allows remote access into another one of your boxes. To use simply type, "ssh" and then the address of the box you're trying to reach, so an example would be, "ssh janelle@dhcp01-janelle". It'll then prompt you for your password for the box you're trying to reach, once you enter that you should now have remote access. 
 
-**cat .bash_history** - This provides a list of previous commands used in the terminal/command prompt. (Type "s .bash_history" before it.)
+    **cat .bash_history** - This provides a list of previous commands used in the terminal/command prompt. (Type "s .bash_history" before it.)
 
-**history -w** - These two commands will help you successfully clear your bash history.
-**history -c**
+    **history -w** - These two commands will help you successfully clear your bash history.
+    **history -c**
 
-********Three New Linux Commands to use in the Future********
+    ********Three New Linux Commands to use in the Future********
 
-**chmod** - chmod is the command and system call used to change the access permissions and the special mode flags of file system objects.
+    **chmod** - chmod is the command and system call used to change the access permissions and the special mode flags of file system objects.
 
-**netstat** - netstat is a command-line network utility that displays network connections for Transmission Control Protocol, routing tables, and a number of network interface and network protocol statistics. netstat stands for Network statistics
+    **netstat** - netstat is a command-line network utility that displays network connections for Transmission Control Protocol, routing tables, and a number of network interface and network protocol statistics. netstat stands for Network statistics
 
-**netcat** - netcat is a computer networking utility for reading from and writing to network connections using TCP or UDP.
+    **netcat** - netcat is a computer networking utility for reading from and writing to network connections using TCP or UDP.
