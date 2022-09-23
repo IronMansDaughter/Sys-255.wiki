@@ -18,7 +18,7 @@ guidevguidev                    51911 gold badge55 silver badges1313 bronze badg
 DNS simply relates to DHCP because the DHCP was configure through our personal domain name system(janelle.local) that we set up a few labs ago. We see this traffic in wireshark and responding to queries from the client and responding back. 
 The link below does a nice job explaining the differences between the two and how to work. 
 
-Link to Article- https://community.fs.com/blog/dhcp-and-dns-difference.html
+****Link to Article****- https://community.fs.com/blog/dhcp-and-dns-difference.html
 
 ***
 
