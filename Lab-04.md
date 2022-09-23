@@ -5,9 +5,24 @@ This lab was all about us setting up DHCP through our ad01 vm and ssh-ing into o
 ********3 Items related to DHCP w/ wireshark:********
 1. UDP(user datagram protocol)- 
 
-"DHCP cannot use TCP as the transport protocol because TCP requires both end-points to have unique IP addresses. At the time a host is required to use DHCP, it does not have an IP address it can source the packets from, nor does it have the IP address of the DHCP server. So it uses 0.0.0.0 as the source IP address and 255.255.255.255 (broadcast) as the destination IP address. These IP addresses are not valid host IP addresses and can be used by multiple clients at any time. So a TCP connection wouldn't be "unique" for lack of a better term."
+"DHCP cannot use TCP as the transport protocol because TCP requires both end-points to have unique IP addresses. At the time a host is required to use DHCP, it does not have an IP address it can source the packets from, nor does it have the IP address of the DHCP server. So it uses 0.0.0.0 as the source IP address and 255.255.255.255 (broadcast) as the destination IP address. These IP addresses are not valid host IP addresses and can be used by multiple clients at any time. So a TCP connection wouldn't be "unique" for lack of a better term." The only choice the DHCP client has is to send out a datagram over UDP to the broadcast address and the server does the same in its reply.
 
-guidevguidev                    51911 gold badge55 silver badges1313 bronze badges, et al. “Why Does DHCP Use UDP and Not TCP?” Network Engineering Stack Exchange, 1 May 1967, https://networkengineering.stackexchange.com/questions/64401/why-does-dhcp-use-udp-and-not-tcp#64402. 
+****Source-****
+guidevguidev                    51911 gold badge55 silver badges1313 bronze badges, et al. “Why Does DHCP Use UDP and Not TCP?” Network Engineering Stack Exchange, 1 May 1967, https://networkengineering.stackexchange.com/questions/64401/why-does-dhcp-use-udp-and-not-tcp#64402.
 
-2. DNS(domain name system)
-3. SSDP(simple service discovery protocol)
+***
+ 
+2. DNS(domain name system)-
+DNS simply relates to DHCP because the DHCP was configure through our personal domain name system(janelle.local) that we set up a few labs ago. We see this traffic in wireshark and responding to queries from the client and responding back. 
+The link below does a nice job explaining the differences between the two and how to work. 
+
+Link to Article- https://community.fs.com/blog/dhcp-and-dns-difference.html
+
+***
+
+
+
+3. CLDAP(Connectionless Lightweight Directory Access Protocol)- 
+
+The Lightweight Directory Access Protocol is an open, vendor-neutral, industry standard application protocol for accessing and maintaining distributed directory information services over an Internet Protocol network. This showed up in our wireshark capture because there was search request for root and this was when I accessed the root through ad01 while ssh-ing into my linux server in order to install DHCP and set it up. 
+
