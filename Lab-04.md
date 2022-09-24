@@ -55,7 +55,7 @@ Disable SSH logins for root:
 
 ![Screen Shot 2022-09-23 at 10 34 24 PM (2)](https://user-images.githubusercontent.com/90567442/192076610-53402119-3609-473b-816f-58ba07a5bcdc.png)
 
-What root’s uid (user id) is.  What is it and based on the logs, what logic is used to prevent root's login?
+****What root’s uid (user id) is.  What is it and based on the logs, what logic is used to prevent root's login?****
 
   Root’s uid is 0. Based on the logs if the uid is 0 then the root user isn’t allowed access. At least until you sign in with another user and then su- over to the root user. So for example I tested my root user and kept getting denied. Then I ssh on with my other user “love” that I created beforehand and then once I was allowed access I su- into my regular user account “janelle” and then I used the sudo -i command to give myself privilege’s and then once I was back into root I could see the logs. 
 
