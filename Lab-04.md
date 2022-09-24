@@ -28,3 +28,19 @@ The link below does a nice job explaining the differences between the two and ho
 
 The Lightweight Directory Access Protocol is an open, vendor-neutral, industry standard application protocol for accessing and maintaining distributed directory information services over an Internet Protocol network. This showed up in our wireshark capture because there was search request for root and this was when I accessed the root through ad01 while ssh-ing into my linux server in order to install DHCP and set it up. 
 
+
+***
+
+********Linux File Permissions:********
+
+Creating a User- So to add a user you simply type the command "useradd" and the their name. Ex. "useradd Fred". Then you can set their password with the command "passwd" and then their name. Ex. "passwd Fred".
+
+Creating Groups- To create a group you type the command "groupadd" and then whatever you want the group to be called. Ex. "groupadd Marketing". 
+
+Add Group Member- To add a member/user to a group type the command "usermod -aG" then whatever group you want that user in, and then the user's name. Ex. "usermod -aG Marketing Fred".
+
+Creating a directory- Type command "mkdir" and then the name of the directory. EX. "mkdir Marketing".
+
+Adjust group in root- In order to change the group in the root directory type the command, "chgrp" then the name and then when you want it. Ex. "chgrp Marketing /Marketing/" Ex. Before ... "root root" after... "root Marketing".
+
+File Permissions for users, groups, and other- So first you need to type "chmod" and then for users it's "u+"and then whatever permissions you want to add, like "rwx". For group it's "g+"and then whatever permissions you want to add, like "rwx". For other it's "o+"and then whatever permissions you want to add, like "rwx". then after you need to put the name of the file you're editing the permissions on. An example who be "chmod g+r bobreview.txt".
