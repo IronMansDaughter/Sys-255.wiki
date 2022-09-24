@@ -45,3 +45,18 @@ Creating a directory- Type command "mkdir" and then the name of the directory. E
 Adjust group in root- In order to change the group in the root directory type the command, "chgrp" then the name and then when you want it. Ex. "chgrp Marketing /Marketing/" Ex. Before ... "root root" after... "root Marketing".
 
 File Permissions for users, groups, and other- So first you need to type "chmod" and then for users it's "u+"and then whatever permissions you want to add, like "rwx". For group it's "g+"and then whatever permissions you want to add, like "rwx". For other it's "o+"and then whatever permissions you want to add, like "rwx". then after you need to put the name of the file you're editing the permissions on. An example who be "chmod g+r bobreview.txt".
+
+
+***
+
+********`Securing SSH`********
+
+Disable SSH logins for root:
+
+Screen Shot 2022-09-23 at 10.34.24 PM (2)
+
+Root’s uid is 0. Based on the logs if the uid is 0 then the root user isn’t allowed access. At least until you sign in with another user and then su- over to the root user. So for example I tested my root user and kept getting denied. Then I ssh on with my other user “love” that I created beforehand and then once I was allowed access I su- into my regular user account “janelle” and then I used the sudo -i command to give myself privilege’s and then once I was back into root I could see the logs. 
+
+Link on Securing SSH- https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root
+
+
