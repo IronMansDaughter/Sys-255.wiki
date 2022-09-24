@@ -1,4 +1,4 @@
-********Lab Summary:********
+`********Lab Summary:********`
 
 This lab was all about us setting up DHCP through our ad01 vm and ssh-ing into our linux server in order to make the correct configurations. We used out windows workstation in order to switch out IP configurations to DHCP. Other than that we also were tasked with finding how to change the default lease time. In order to change this you must enter your vim file for DHCP config and then type the two lines "default-lease-time 3600;" next line "max-lease-time 14400;". The numbers are how many second the lease may last, so for this example I set the default time to 1 hour and the max lease time to 4 hours. That way when the time is up the user's IP expires and they get a new one. 
 
