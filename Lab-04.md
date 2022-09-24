@@ -61,6 +61,10 @@ Disable SSH logins for root:
 
 Link on Securing SSH- https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root
 
+
+***
+
+
 ********`How to create a root privileged user:`********
 
 ![image](https://user-images.githubusercontent.com/90567442/192076807-2ffaacf9-cc88-408f-aa76-dbed774bd312.png)
