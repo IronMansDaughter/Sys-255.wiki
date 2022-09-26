@@ -72,3 +72,6 @@ Link on Securing SSH- https://www.a2hosting.com/kb/getting-started-guide/accessi
 
 Link to article for more into on privileged users and how to use them- https://www.shellhacks.com/how-to-grant-root-access-user-root-privileges-linux/
 
+
+![image](https://user-images.githubusercontent.com/90567442/192174022-8632d29c-4482-4ff2-8f4b-ea32ade53214.png)
+
