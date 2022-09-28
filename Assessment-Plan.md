@@ -23,10 +23,15 @@ ad01-janelle
 ********`Users:`********
 
 janelle
+
 love
+
 john
+
 Alice
+
 Bob
+
 Charlie
 
 ********`IP's:`******** IP addresses obtained automatically through dhcp configuration:
