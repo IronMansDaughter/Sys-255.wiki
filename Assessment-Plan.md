@@ -24,7 +24,7 @@ Alice
 Bob
 Charlie
 
-********`IPs:`********IP addresses obtained automatically through dhcp configuration:
+********`IP's:`******** IP addresses obtained automatically through dhcp configuration:
 
 dchp -subnet 10.0.5.0 netmask 255.255.255.0 {
 option routers 10.0.5.2;
