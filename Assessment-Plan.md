@@ -5,14 +5,19 @@
 ********`Devices:`********
 
 dhcp01
+
 wks01
+
 ad01
+
 fw01
 
 ********`Hostnames:`********
 
 wks01-janelle
+
 dhcp01-janelle
+
 ad01-janelle
 
 ********`Users:`********
