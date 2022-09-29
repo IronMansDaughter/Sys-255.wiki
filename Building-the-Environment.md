@@ -45,7 +45,7 @@
 
 ***
 
-        Set up Local Admin Account
+`Set up Local Admin Account`
 
 1. Open lusrmgr.msc in wks01
 
@@ -55,7 +55,7 @@
 
 4. Select ok and then log out and log in
 
-        Windows 10 - Work Station Set up
+`Windows 10 - Work Station Set up`
 
 1. Make sure the adapter is set to your LAN
 
@@ -100,7 +100,7 @@
 
 2. Change admin password to whatever you want - This local password will end up being the Domain Administrator's password!
 
-        Host and Network Configuration
+`Host and Network Configuration`
 
 1. Open and start server manager
 
