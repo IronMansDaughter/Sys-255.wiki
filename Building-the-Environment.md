@@ -174,6 +174,31 @@
 
 ![image](https://user-images.githubusercontent.com/90567442/193126653-0dc38555-d7e7-4d24-a0e3-29488be514ef.png)
 
+3. Uncheck user must change password at next login.
+
+4.  Right click new adm acct - add to group - object type = "Groups or Built..." - local = "yourname.local" object name = "Domain Admins"
+
+5. Create a non-privileged account (Skip the addition to Domain Admins) for user first.lastname
+
+
+`Preparing wks01 to join yourname.local`
+
+1. Set wks01's DNS to 10.0.5.5 (ad01's address), since our DNS has those 2 new A and PTR records created earlier.
+
+![image](https://user-images.githubusercontent.com/90567442/193130715-b15a73c0-7fb3-4e4d-bd11-1fba566a8c0e.png)
+
+2. Quickly run "nslookup 10.0.5.2" - "nslookup fw01-fistname.firstname.local" - "ping fw01-fistname.firstname.local" "ping firstname.local"
+
+`Joining WKS01 to your new domain`
+
+1. System Properties - computer name - change - Change name to = "wks01-firstname" - member of domain = firstname
+
+![image](https://user-images.githubusercontent.com/90567442/193133425-5be6923c-ece4-4503-91c0-d30dbb7d0665.png)
+
+2. For password use the one you created in AD01
+
+3. Once welcomed into domain - restart
+
 
 
        
