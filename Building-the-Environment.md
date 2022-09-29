@@ -67,6 +67,23 @@
 
 ![image](https://user-images.githubusercontent.com/90567442/193059692-6986ad87-0c3e-4860-9f41-5ec161c34fa2.png)
 
+***
+
+        fw01 gui configuration
+
+1. Navigate to fw01's IP LAN IP address (bypass any certificate warning). - Type 10.0.5.2 in web browser in url search
+
+2. pfsense - user = "admin" and password = "pfsense"
+
+3. Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN
+    System Wizard: General Information
+    Hostname: fw1-yourfirstname
+    Domain: yourfirstname.local
+    Primary DNS: 8.8.8.8
+    System Wizard:  Configure WAN Interface
+    RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+    System / User Manager:  Set Root Password
+
 
 
 
