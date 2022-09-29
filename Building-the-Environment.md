@@ -173,7 +173,8 @@
 
 2. Full name = fist last (adm) - user logon name = fist.last-adm@fistname.local - pre-Windows2000 = "FIRST\"(all caps) - first.last-adm
 
-<img src="![image](https://user-images.githubusercontent.com/90567442/193124887-ff40aaa8-a329-4869-ac21-9210d980c083.png)" width="400" height="400">
+![image](https://user-images.githubusercontent.com/90567442/193126653-0dc38555-d7e7-4d24-a0e3-29488be514ef.png)
+
 
 
        
