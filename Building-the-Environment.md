@@ -14,4 +14,28 @@
 
 ![image](https://user-images.githubusercontent.com/90567442/193042663-41d6aee1-509a-415a-b591-45906ff2e18e.png)
 
-5. 
+        Set Interface IP Address
+
+`Select 2 to Set interface IP Address`
+
+1. Select 1 again to pick the WAN interface - Do not use DHCP for the WAN IPv4 address
+
+2. You are using a 24 bit subnet mask
+
+3. For the WAN, your upstream gateway is 10.0.17.2 - Use the gateway as your IPv4 name server as well - We will not be using IPv6, respond no when asked about DHCP.
+
+4. Press <ENTER> to bypass IPv6 configuration - When asked about HTTP for the GUI, respond no (we want to use secure https)
+
+`Select 2 again to configure the other Interface's IP Address`
+
+1. Select 2 to pick the LAN interface - We are not using DHCP
+
+2. Your LAN IP Address is 10.0.5.2.
+
+3. You are using a 24 bit subnet mask
+
+4. Press <ENTER> - You do not have an upstream LAN gateway (you are the gateway for the LAN).  
+
+5. No DHCP - Press <ENTER> to bypass IPv6 configuration
+
+6. Do not enable a LAN DHCP Server - Do not revert to HTTP
