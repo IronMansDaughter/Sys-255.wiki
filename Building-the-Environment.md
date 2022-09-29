@@ -1,6 +1,6 @@
 ********`Lab 1:`********
 
-        **`Assign Interfaces`**
+        Assign Interfaces
 1. Firewall-Right click-edit-change network adapter 1 to WAN and make second network adapter to LAN
     All the other machines should stay on the LAN
     Make note of adapter 1's(WAN) MAC address and adapter 2's(LAN) MAC address
