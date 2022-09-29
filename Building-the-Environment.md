@@ -1,6 +1,7 @@
 ********`Lab 1:`********
 
-        Assign Interfaces on Firewall
+`Assign Interfaces on Firewall`
+
 1. Firewall-Right click-edit-change network adapter 1 to WAN and make second network adapter to LAN
     All the other machines should stay on the LAN
     Make note of adapter 1's(WAN) MAC address and adapter 2's(LAN) MAC address
@@ -17,7 +18,7 @@
 ***
 
 
-        Set Interface IP Address
+`Set Interface IP Address`
 
 `Select 2 to Set interface IP Address`
 
@@ -69,7 +70,7 @@
 
 ***
 
-        fw01 gui configuration
+`fw01 gui configuration`
 
 1. Navigate to fw01's IP LAN IP address (bypass any certificate warning). - Type 10.0.5.2 in web browser in url search
 
