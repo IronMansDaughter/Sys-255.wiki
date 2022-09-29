@@ -1,4 +1,5 @@
 ********`Lab 1:`********
+
         **`Assign Interfaces`**
 1. Firewall-Right click-edit-change network adapter 1 to WAN and make second network adapter to LAN
     All the other machines should stay on the LAN
