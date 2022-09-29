@@ -163,7 +163,7 @@
 
 2. Create a new PTR record from the A record of fw01-yourname and ad01-yourname by unchecking, applying checking the update PTR record check box, and re-applying fw01's properties.
 
-![image](https://user-images.githubusercontent.com/90567442/193120962-e694d54b-0e65-4423-94ab-7ddaa05b36c4.png)
+![image](https://user-images.githubusercontent.com/90567442/193126948-62641e19-3960-479e-a720-50ee442a3e70.png)
 
 3. Refresh the view by hit the green icon at the top bar
 
