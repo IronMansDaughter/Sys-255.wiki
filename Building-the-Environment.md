@@ -76,12 +76,19 @@
 2. pfsense - user = "admin" and password = "pfsense"
 
 3. Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN
+
     System Wizard: General Information
+
     Hostname: fw1-yourfirstname
+
     Domain: yourfirstname.local
+
     Primary DNS: 8.8.8.8
+
     System Wizard:  Configure WAN Interface
+
     RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+
     System / User Manager:  Set Root Password
 
 
