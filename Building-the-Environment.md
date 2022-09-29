@@ -155,7 +155,22 @@
 
 3. Right click yourname.local and select "New Host (A or AAAA)"
 
-4. 
+4. Host = "fw01-yourname" - Fully Qualified Domain Name = "fw01-yourname.yourname.local." - ip address = "10.0.5.2" - check update PTR
+
+`Reverse DNS`
+
+1. In DNS manager right click "Reverse Lookup Zones" - new zone - use the default, but add a Network ID 10.0.5
+
+2. Create a new PTR record from the A record of fw01-yourname and ad01-yourname by unchecking, applying checking the update PTR record check box, and re-applying fw01's properties.
+
+![image](https://user-images.githubusercontent.com/90567442/193120962-e694d54b-0e65-4423-94ab-7ddaa05b36c4.png)
+
+3. Refresh the view by hit the green icon at the top bar
+
+`Create Named Domain Users on ad01`
+
+
+
 
 
        
