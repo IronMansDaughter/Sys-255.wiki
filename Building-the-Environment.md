@@ -66,8 +66,7 @@
 
 4. Network Configuration - Ethernet - adapter - IPv4 - The follwing info should look this the photo below
 
-![image](https://user-images.githubusercontent.com/90567442/193059692-6986ad87-0c3e-4860-9f41-5ec161c34fa2.png)
-
+![image](https://user-images.githubusercontent.com/90567442/193127212-72557b86-0da6-416e-89bf-7bfc5a1dfef7.png)
 ***
 
 `fw01 gui configuration`
