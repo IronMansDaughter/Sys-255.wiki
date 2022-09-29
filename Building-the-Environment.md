@@ -169,8 +169,11 @@
 
 `Create Named Domain Users on ad01`
 
+1. On AD01, find the Active Directory Users and Computers option. - right click user folder - add a new User.
 
+2. Full name = fist last (adm) - user logon name = fist.last-adm@fistname.local - pre-Windows2000 = "FIRST\"(all caps) - first.last-adm
 
+<img src="![image](https://user-images.githubusercontent.com/90567442/193124887-ff40aaa8-a329-4869-ac21-9210d980c083.png)" width="200" />
 
 
        
