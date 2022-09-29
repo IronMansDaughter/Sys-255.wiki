@@ -45,6 +45,15 @@
 
 ***
 
+        Set up Local Admin Account
+
+1. Open lusrmgr.msc in wks01
+
+2. Create a new user with your first and last name - Description = New Local Admin Acct - check Password never expires
+
+3. Right click on your new user - go to properties - member of - object=group - location=wks01-NAME - object names=wks01-NAME\Administrators 
+
+4. Select ok and then log out and log in
 
         Windows 10 - Work Station Set up
 
@@ -52,9 +61,14 @@
 
 2. Open File Explorer - Right-click on “This PC” - Click “Properties” - Click on “Change Settings” - Click “Change” next to “To rename this computer…” - Then type: wks01-yourfirstname - Check “firstname” to your real first name.
 
-***
+3. run whoami and hostname to make sure you're in your local account
+
+4. Network Configuration - Ethernet - adapter - IPv4 - The follwing info should look this the photo below
+
+![image](https://user-images.githubusercontent.com/90567442/193059692-6986ad87-0c3e-4860-9f41-5ec161c34fa2.png)
 
 
-        Set up Local Admin Account
 
-1. 
+
+       
+       
