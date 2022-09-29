@@ -103,7 +103,7 @@
 
 `Host and Network Configuration`
 
-1. Open and start server manager
+1. Open and start server manager- either config this way or the way in #2
 
 2. Click the network icon in the bottom right of your screen and change the internet settings to the following:
 
@@ -115,8 +115,18 @@
 
     DNS 10.0.5.2
 
-3. 
+3. Select "yes" to discoverable option if prompted 
 
+4. Reboot
 
+`Network Checking`
+
+1. Use powershell to run "whoami" and ping google.com to test external connectivity 
+
+`Installing ADDS Role`
+
+1. Open Server Manager - click "manage" in menu - select "Add roles and Features"
+
+2. 
        
        
