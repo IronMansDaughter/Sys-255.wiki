@@ -1,6 +1,6 @@
 ********`Lab 1:`********
 
-        Assign Interfaces
+        Assign Interfaces on Firewall
 1. Firewall-Right click-edit-change network adapter 1 to WAN and make second network adapter to LAN
     All the other machines should stay on the LAN
     Make note of adapter 1's(WAN) MAC address and adapter 2's(LAN) MAC address
@@ -13,6 +13,9 @@
 4. If successful it should look like this- 
 
 ![image](https://user-images.githubusercontent.com/90567442/193042663-41d6aee1-509a-415a-b591-45906ff2e18e.png)
+
+***
+
 
         Set Interface IP Address
 
@@ -39,3 +42,19 @@
 5. No DHCP - Press <ENTER> to bypass IPv6 configuration
 
 6. Do not enable a LAN DHCP Server - Do not revert to HTTP
+
+***
+
+
+        Windows 10 - Work Station Set up
+
+1. Make sure the adapter is set to your LAN
+
+2. Open File Explorer - Right-click on “This PC” - Click “Properties” - Click on “Change Settings” - Click “Change” next to “To rename this computer…” - Then type: wks01-yourfirstname - Check “firstname” to your real first name.
+
+***
+
+
+        Set up Local Admin Account
+
+1. 
