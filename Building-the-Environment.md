@@ -153,7 +153,7 @@
 
 2. Find and expand the forward lookup zone for your new domain
 
-3. right click yourname.local and select "New Host (A or AAAA)"
+3. Right click yourname.local and select "New Host (A or AAAA)"
 
 4. 
 
