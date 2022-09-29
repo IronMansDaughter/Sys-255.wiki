@@ -127,6 +127,35 @@
 
 1. Open Server Manager - click "manage" in menu - select "Add roles and Features"
 
-2. 
-       
+2. Select Active Directory Domain Services->Add Features.  Pick Active Directory Domain 
+
+3. Choose "restart" - select "yes" on the confirmation dialog
+
+`Promoton`
+
+1. Click the warning icon by the flag in the server manager
+
+2. Click "Deployment Configuration" and then select "add new forest"
+
+3. Root Domain Name = your first name.local
+
+4. Enter a DSRM password
+
+5. You'll see a DNS error, that's fine - click through to install and reboot
+
+6. Log in as your domain administrator(name in all caps\Administrator), not your local administrator 
+
+`DNS` You can check to see the change in the DNS server address - optional
+
+`Adding a DNS Record`
+
+1. Go to your DNS - right click on ad01-yourname 10.0.5.5 - select DNS manager
+
+2. Find and expand the forward lookup zone for your new domain
+
+3. right click yourname.local and select "New Host (A or AAAA)"
+
+4. 
+
+
        
