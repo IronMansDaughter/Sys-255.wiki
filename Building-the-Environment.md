@@ -193,7 +193,7 @@
 
 1. System Properties - computer name - change - Change name to = "wks01-firstname" - member of domain = firstname
 
-![image](https://user-images.githubusercontent.com/90567442/193133425-5be6923c-ece4-4503-91c0-d30dbb7d0665.png)
+![image](https://user-images.githubusercontent.com/90567442/193134351-a2e4f68e-6044-4151-b0b5-4b757772f7e3.png)
 
 2. For password use the one you created in AD01
 
