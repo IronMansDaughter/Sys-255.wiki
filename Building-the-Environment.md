@@ -92,6 +92,29 @@
     System / User Manager:  Set Root Password
 
 
+***
+
+`Lab 2:`
+
+1. Make sure ad01 is on LAN for Network Adapter
+
+2. Change admin password to whatever you want - This local password will end up being the Domain Administrator's password!
+
+        Host and Network Configuration
+
+1. Open and start server manager
+
+2. Click the network icon in the bottom right of your screen and change the internet settings to the following:
+
+    IP Address:  10.0.5.5
+
+    Netmask: 255.255.255.0
+
+    Gateway 10.0.5.2 (Make sure fw01 is running).
+
+    DNS 10.0.5.2
+
+3. 
 
 
        
