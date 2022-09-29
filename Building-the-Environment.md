@@ -6,7 +6,7 @@
 
 2. Power on Firewall and open web console
 
-3.In terminal-"Enter an option" -1 - WAN = em0 and LAN = em1 (if asked for another interface-just hit enter)
+3. In terminal-"Enter an option" -1 - WAN = em0 and LAN = em1 (if asked for another interface-just hit enter)
 
 
 4. If successful it should look like this- 
