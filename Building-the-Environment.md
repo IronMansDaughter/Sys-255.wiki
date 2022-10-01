@@ -66,7 +66,7 @@
 
 4. Network Configuration - Ethernet - adapter - IPv4 - The follwing info should look this the photo below
 
-![image](https://user-images.githubusercontent.com/90567442/193127212-72557b86-0da6-416e-89bf-7bfc5a1dfef7.png)
+![image](https://user-images.githubusercontent.com/90567442/193425170-21de1a32-e635-4614-9f69-37e629ae4af6.png)
 ***
 
 `fw01 gui configuration`
@@ -162,7 +162,7 @@
 
 2. Create a new PTR record from the A record of fw01-yourname and ad01-yourname by unchecking, applying checking the update PTR record check box, and re-applying fw01's properties.
 
-![image](https://user-images.githubusercontent.com/90567442/193126948-62641e19-3960-479e-a720-50ee442a3e70.png)
+![image](https://user-images.githubusercontent.com/90567442/193425185-325a24c6-073e-4ee5-bfb2-b8cb31704ef0.png)
 
 3. Refresh the view by hit the green icon at the top bar
 
@@ -172,7 +172,7 @@
 
 2. Full name = fist last (adm) - user logon name = fist.last-adm@fistname.local - pre-Windows2000 = "FIRST\"(all caps) - first.last-adm
 
-![image](https://user-images.githubusercontent.com/90567442/193126653-0dc38555-d7e7-4d24-a0e3-29488be514ef.png)
+![image](https://user-images.githubusercontent.com/90567442/193425214-c165fe51-19f8-4132-95ea-2ebf9c1ac7dd.png)
 
 3. Uncheck user must change password at next login.
 
@@ -185,7 +185,7 @@
 
 1. Set wks01's DNS to 10.0.5.5 (ad01's address), since our DNS has those 2 new A and PTR records created earlier.
 
-![image](https://user-images.githubusercontent.com/90567442/193130715-b15a73c0-7fb3-4e4d-bd11-1fba566a8c0e.png)
+![image](https://user-images.githubusercontent.com/90567442/193425241-6bfa096a-6abf-4d8c-84cc-e3bd0cf2ee5d.png)
 
 2. Quickly run "nslookup 10.0.5.2" - "nslookup fw01-fistname.firstname.local" - "ping fw01-fistname.firstname.local" "ping firstname.local"
 
@@ -311,13 +311,23 @@ lastly make sure there is an "X" in the automatically connect option
 
 `Changing the Lease Time`
 
+ In order to change this you must enter your vim file for DHCP config and then type the two lines "default-lease-time 3600;" next line "max-lease-time 14400;".
+
 1. ssh into ad01 ("ssh firstname@dhcp01-firstname")
 
 2. Type: "sudo -i" and input password
 
 3. Type: "vi /etc/dhcp/dhcpd.conf" enter
 
-4. Enter the following into your new file - 
+4. Enter the following into your new file -  "default-lease-time 3600;" next line "max-lease-time 14400;" - place these lines below the other info
+
+![image](https://user-images.githubusercontent.com/90567442/193425140-348e3ccb-ded1-4168-b12d-b26824dbc3fb.png)
+
+
+`Lab 5`
+
+
+
 
 
 
