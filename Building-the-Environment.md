@@ -199,6 +199,15 @@
 
 3. Once welcomed into domain - restart
 
+`Lab 3`
 
+`Networking dhcp01`
 
-       
+1. Config dhcp machine to be the LAN and take a snapshot
+
+2. default pass word: Centos | root | Ch@mpl@1n!22
+
+3. set dhcp01 network settings to the following:
+
+![image](https://user-images.githubusercontent.com/90567442/193421154-d4751219-dd3e-4695-aa3a-b3b1ad474e3f.png)
+
