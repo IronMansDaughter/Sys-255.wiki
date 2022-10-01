@@ -205,9 +205,114 @@
 
 1. Config dhcp machine to be the LAN and take a snapshot
 
-2. default pass word: Centos | root | Ch@mpl@1n!22
+2. Log into root: default pass word: Centos | root | Ch@mpl@1n!22
 
-3. set dhcp01 network settings to the following:
+3. Type command: "nmtui" (use arrow keys to navigate.) - change IPv4 from auto to manual - click hide to show and then change the settings 
+
+4.. set dhcp01 network settings to the following:
 
 ![image](https://user-images.githubusercontent.com/90567442/193421154-d4751219-dd3e-4695-aa3a-b3b1ad474e3f.png)
+
+lastly make sure there is an "X" in the automatically connect option
+
+5. Navigate back to menu and change hostname and hit ok and then back to menu and then hit "quit"
+
+6. type command in terminal: "systemctl restart network"
+
+7. Exit and then get back into root
+
+`Adding a privileged user`
+
+1. Type command: "useradd "firstname"" - type command: "passwd "firstname"" and then set your new password
+
+2. Type command: "usermod -aG wheel "firstname"" - then exit and log in with your new user in terminal 
+
+3. ping google.com, ad01, and fw01 t test if you did it correctly
+
+`DNS` - Add A and PTR records for dhcp01 to the DNS configuration on ad01.
+
+1. Go to your DNS - right click on ad01-yourname 10.0.5.5 - select DNS manager
+
+2. Find and expand the forward lookup zone for your new domain
+
+3. Right click yourname.local and select "New Host (A or AAAA)"
+
+4. Host = "dhcp01-yourname" - Fully Qualified Domain Name = "dhcp01-yourname.yourname.local." - ip address = "10.0.5.2" - check update PTR
+
+`Reverse DNS`
+
+1. In DNS manager right click "Reverse Lookup Zones" - new zone - use the default, but add a Network ID 10.0.5
+
+2. Create a new PTR record from the A record of dhcp-yourname and ad01-yourname by unchecking, applying checking the update PTR record check box, and re-applying dhcp's properties.
+
+![image](https://user-images.githubusercontent.com/90567442/193421989-9ba19a28-eb9d-4cb4-b010-e05ff57533d9.png)
+
+3. ping -n 1 dhcp01-rubeus to test if it worked
+
+`Remote Access from ad01`
+
+1. Type command in terminal: "ssh firstname@dhcp01-firstname"
+
+2. Type: "mkdir sys255" enter "cd sys255/" enter "pwd" enter "sudo yum install tree" enter - input password
+
+3. When installation is complete exit ssh if you want/ we need to re-ssh right back in to install dhcp services
+
+`Lab 4`
+
+1. ssh from ad01 to dhcp01
+
+2. login as yourfirstname user("janelle") - input password
+
+3. Type command: "sudo yum install dhcp"
+
+4. Type "y" for yes -  and stay in the terminal
+
+`Configuring DHCP Services`
+
+1. Type: "sudo -i" and input password
+
+2. Type: "vi /etc/dhcp/dhcpd.conf" enter
+
+3. Enter the following into your new file below the comments (# denotes a comment).  Change the domain-name to yourname.local.
+
+![image](https://user-images.githubusercontent.com/90567442/193422799-e2b129f8-5102-4987-afb7-04f4c485253e.png)
+
+4. When down save and quit by hitting escape and typing w: - enter - then hit escape again and type quit:
+
+`Starting DHCP Services`
+
+1. Make sure you're in root and then type the command: "systemctl start dhcpd" enter - stay in the same terminal
+
+`Enabling the service to start at boot.`
+
+1. While in root type: "systemctl enable dhcpd"
+
+`Configuring the Firewall to allow incoming DHCP requests`
+
+1. (root)Type command: "firewall-cmd --list-all" 
+
+2. "firewall-cmd --add-service=dhcp --permanent"
+
+3. "firewall-cmd --reload"
+
+4. "firewall-cmd --list-all" - the services section should look like this now:
+
+![image](https://user-images.githubusercontent.com/90567442/193423391-62951be5-73a9-4b90-900a-f7bbbdbda9d9.png)
+
+5. Exit root and then exit again
+
+`Windows 10 DHCP Client`
+
+1. As a privileged user, you will now re-configure networking on WKS01 to use dynamic addressing rather than static addresses.
+
+2. Go to ethernet settings - change adapter - properties - click on IPv4 -  click "obtain an IP address automatically" - and DNS automatically
+
+![image](https://user-images.githubusercontent.com/90567442/193423589-32fb9ade-97e8-444d-831e-6b2f8d5e8d02.png)
+
+
+
+
+
+
+
 
