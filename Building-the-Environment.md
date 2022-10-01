@@ -309,9 +309,15 @@ lastly make sure there is an "X" in the automatically connect option
 
 ![image](https://user-images.githubusercontent.com/90567442/193423589-32fb9ade-97e8-444d-831e-6b2f8d5e8d02.png)
 
+`Changing the Lease Time`
 
+1. ssh into ad01 ("ssh firstname@dhcp01-firstname")
 
+2. Type: "sudo -i" and input password
 
+3. Type: "vi /etc/dhcp/dhcpd.conf" enter
+
+4. Enter the following into your new file - 
 
 
 
