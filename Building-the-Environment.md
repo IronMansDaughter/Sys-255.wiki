@@ -326,6 +326,9 @@ lastly make sure there is an "X" in the automatically connect option
 
 `Lab 5`
 
+I don't think he wants us to do week 5, but if he does or you feel like you want to, here's the link to the lab:
+
+https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit
 
 
 
