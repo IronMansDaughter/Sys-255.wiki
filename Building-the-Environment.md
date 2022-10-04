@@ -38,7 +38,7 @@
 
 3. You are using a 24 bit subnet mask
 
-4. Press <ENTER> - You do not have an upstream LAN gateway (you are the gateway for the LAN).  
+4. Press ENTER - You do not have an upstream LAN gateway (you are the gateway for the LAN).  
 
 5. No DHCP - Press <ENTER> to bypass IPv6 configuration
 
