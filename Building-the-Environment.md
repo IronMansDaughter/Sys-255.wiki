@@ -34,7 +34,7 @@
 
 1. Select 2 to pick the LAN interface - We are not using DHCP
 
-2. Your LAN IP Address is 10.0.5.2.
+2. Your LAN IP Address is 10.0.5.6.
 
 3. You are using a 24 bit subnet mask
 
