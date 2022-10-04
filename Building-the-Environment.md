@@ -28,7 +28,7 @@
 
 3. For the WAN, your upstream gateway is 10.0.17.2 - Use the gateway as your IPv4 name server as well - We will not be using IPv6, respond no when asked about DHCP.
 
-4. Press <ENTER> to bypass IPv6 configuration - When asked about HTTP for the GUI, respond no (we want to use secure https)
+4. Press ENTER to bypass IPv6 configuration - When asked about HTTP for the GUI, respond no (we want to use secure https)
 
 `Select 2 again to configure the other Interface's IP Address`
 
