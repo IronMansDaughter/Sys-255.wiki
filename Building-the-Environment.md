@@ -34,7 +34,7 @@
 
 1. Select 2 to pick the LAN interface - We are not using DHCP
 
-2. Your LAN IP Address is 10.0.5.6.
+2. Your LAN IP Address is 10.0.5.2.
 
 3. You are using a 24 bit subnet mask
 
@@ -106,13 +106,13 @@
 
 2. Click the network icon in the bottom right of your screen and change the internet settings to the following:
 
-    IP Address:  10.0.5.5
+    IP Address:  10.0.5.6
 
     Netmask: 255.255.255.0
 
     Gateway 10.0.5.2 (Make sure fw01 is running).
 
-    DNS 10.0.5.2
+    DNS 10.0.5.
 
 3. Select "yes" to discoverable option if prompted 
 
@@ -148,7 +148,7 @@
 
 `Adding a DNS Record`
 
-1. Go to your DNS - right click on ad01-yourname 10.0.5.5 - select DNS manager
+1. Go to your DNS - right click on ad01-yourname 10.0.5.6 - select DNS manager
 
 2. Find and expand the forward lookup zone for your new domain
 
@@ -183,7 +183,7 @@
 
 `Preparing wks01 to join yourname.local`
 
-1. Set wks01's DNS to 10.0.5.5 (ad01's address), since our DNS has those 2 new A and PTR records created earlier.
+1. Set wks01's DNS to 10.0.5.6 (ad01's address), since our DNS has those 2 new A and PTR records created earlier.
 
 ![image](https://user-images.githubusercontent.com/90567442/193425241-6bfa096a-6abf-4d8c-84cc-e3bd0cf2ee5d.png)
 
@@ -231,7 +231,7 @@ lastly make sure there is an "X" in the automatically connect option
 
 `DNS` - Add A and PTR records for dhcp01 to the DNS configuration on ad01.
 
-1. Go to your DNS - right click on ad01-yourname 10.0.5.5 - select DNS manager
+1. Go to your DNS - right click on ad01-yourname 10.0.5.6 - select DNS manager
 
 2. Find and expand the forward lookup zone for your new domain
 
