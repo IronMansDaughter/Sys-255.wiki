@@ -39,7 +39,7 @@ Step 7: Go to the Common tab, check the Run in logged on users’s security cont
 
 Step 8: Select New Item -> Security Group -> your group name;
 
-Step 9: Save the changes and the drive should be found in the file explorer under "This PC"
+Step 9: Save the changes 
 
 `Exploring a Lab Topic Further:`
 
@@ -51,4 +51,6 @@ Follow screenshots below if interested in this:
 ![image](https://user-images.githubusercontent.com/90567442/197435415-d0da63c8-19f8-4c7d-b3bd-7e67331c984a.png)
 ![image](https://user-images.githubusercontent.com/90567442/197435434-2eb4ec34-f809-4f85-8bb8-1af27f4de4b3.png)
 
+`How to get the Drive to Show up:`
 
+Steps: Click on "This PC" - then click computer - then click mapped drive -then select the letter you want to represent the drive- then write in the location on the networked drive- then click finish and the drive should appear with the other drives. 
