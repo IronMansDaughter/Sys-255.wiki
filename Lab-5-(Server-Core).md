@@ -1,6 +1,6 @@
 `Reflection: `
 
-The lab went fairly well, I made a stupid mistake and forgot the hit apply for the second window. Once this issue was sorted out however, Bob was denied access to the sales share and then .txt file that Alice made, so all was well. I was a little confused on Deliverable 5, but I think I worked out the jest of it, however my method could be completely incorrect for how I mapped the drive to the Sales Share. My method and steps are written below:
+The lab went fairly well, I made a stupid mistake and forgot the hit apply for the second window. Once this issue was sorted out however, Bob was denied access to the sales share in the .txt file that Alice made, so all was well. I was a little confused on Deliverable 5, but I think I worked out the jest of it, however my method could be completely incorrect for how I mapped the drive to the Sales Share. My method and steps are written below:
 
 `Mapping the S:\ drive to the sales Share (through a group policy):`
 
