@@ -28,7 +28,7 @@ Step 4: In the General tab, specify the connection settings for your network dri
 
     Connect as: this option is not available now since Microsoft currently doesn’t allow storing passwords in Group Policy settings.
 
-![image](https://user-images.githubusercontent.com/90567442/197434016-13cd2689-c775-428c-b8b2-e23a6fb00241.png)
+![image](https://user-images.githubusercontent.com/90567442/197434545-b91d6529-1401-470c-a213-897f93fd6d79.png)
 
 
 Step 5: Drive Letter: assign a drive letter for shared folder;
