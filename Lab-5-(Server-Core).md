@@ -53,4 +53,4 @@ Follow screenshots below if interested in this:
 
 `How to get the Drive to Show up:`
 
-Steps: Click on "This PC" - then click computer - then click mapped drive -then select the letter you want to represent the drive- then write in the location on the networked drive- then click finish and the drive should appear with the other drives. 
+Steps: Click on "This PC" in the file explorer - then click computer - then click mapped drive -then select the letter you want to represent the drive- then write in the location on the networked drive- then click finish and the drive should appear with the other drives. 
