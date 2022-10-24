@@ -40,3 +40,15 @@ Step 7: Go to the Common tab, check the Run in logged on users’s security cont
 Step 8: Select New Item -> Security Group -> your group name;
 
 Step 9: Save the changes and the drive should be found in the file explorer under "This PC"
+
+`Exploring a Lab Topic Further:`
+
+You can create folders for your network drives allow NTFS permissions so user can't access other people's data:
+
+Follow screenshots below if interested in this:
+
+![image](https://user-images.githubusercontent.com/90567442/197435386-706c0616-1f65-4f46-ae66-02a387fcc066.png)
+![image](https://user-images.githubusercontent.com/90567442/197435415-d0da63c8-19f8-4c7d-b3bd-7e67331c984a.png)
+![image](https://user-images.githubusercontent.com/90567442/197435434-2eb4ec34-f809-4f85-8bb8-1af27f4de4b3.png)
+
+
