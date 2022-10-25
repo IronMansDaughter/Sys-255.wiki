@@ -1,0 +1,1 @@
+Steps on how to configure DHCP for the windows machine:
