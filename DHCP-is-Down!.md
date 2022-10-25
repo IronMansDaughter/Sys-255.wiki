@@ -14,6 +14,6 @@ Steps on how to configure DHCP for the windows machine:
 
 `Step 6:` Then after you click through the rest of the steps and hit finish, then head over to your wks and open powershell and then type in the command, "ipconfig /all" 
 
-Step 7: If the info isn't showing up still then use the next 2 commands, "ipconfig /release" and "ipconfig /renew"
+`Step 7:` If the info isn't showing up still then use the next 2 commands, "ipconfig /release" and "ipconfig /renew"
 
-Step 8: All your info should be showing up correctly by now your DHCP server is happy.
+`Step 8:` All your info should be showing up correctly by now your DHCP server is happy.
