@@ -1,4 +1,4 @@
-Steps on how to configure DHCP for the windows machine:
+Steps on how to configure DHCP on a Windows member server:
 ***
 
 
