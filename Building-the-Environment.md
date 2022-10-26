@@ -277,7 +277,7 @@ lastly make sure there is an "X" in the automatically connect option
 
 ![image](https://user-images.githubusercontent.com/90567442/193422799-e2b129f8-5102-4987-afb7-04f4c485253e.png)
 
-4. When down save and quit by hitting escape and typing w: - enter - then hit escape again and type quit:
+4. When down save and quit by hitting escape and typing :w - enter - then hit escape again and type :quit or :quit! 
 
 `Starting DHCP Services`
 
