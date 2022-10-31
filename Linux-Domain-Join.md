@@ -1,5 +1,9 @@
 **`Lab Reflection:`**
 
+This portion of the lab went fairly well and easy, however I was stumped for a little bit because it was not working. Turns out I was using the wrong account, but once I was using my -adm account all worked smoothly. 
+
+**`Lab Steps:`**
+
 `Realm Joining`
 
 Step 1: Use the command "realm join --user=janelle.fisher-adm@janelle.local janelle.local" 
