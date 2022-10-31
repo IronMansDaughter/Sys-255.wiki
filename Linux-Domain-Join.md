@@ -1,6 +1,7 @@
 **`Lab Reflection:`**
 
 `Realm Joining`
+
 Step 1: Use the command "realm join --user=janelle.fisher-adm@janelle.local janelle.local" 
 
     The outline for this command is: realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local -- Use the "realm list" command to see the configuration and packages. 
