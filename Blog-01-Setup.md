@@ -1,5 +1,7 @@
 IP Address:
+
 10.0.5.7 - Blog01
+
 10.0.5.6 - DNS
 
 Steps:
