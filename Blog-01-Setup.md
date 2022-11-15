@@ -42,4 +42,4 @@ sudo yum install -y php
 
 ![image](https://user-images.githubusercontent.com/90567442/201817911-99b0e1f6-d433-47d3-8a24-3e9b98ff293d.png)
 
-Link: https://www.youtube.com/watch?v=gFcRtGhblP0
+Link: https://www.youtube.com/watch?v=gFcRtGhblP0  Start watching the video at minute 6
