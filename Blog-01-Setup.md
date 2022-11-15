@@ -6,11 +6,11 @@ IP Address:
 
 Steps:
 
-`- Use nmtui to set the ip addresses` 
+`Use nmtui to set the ip addresses` 
 
-`- Make the reverse records in the DNS in the server manager (AAA Records)`
+`Make the reverse records in the DNS in the server manager (AAA Records)`
 
-`- Join the Domain `
+`Join the Domain `
 
 <img width="623" alt="Screen Shot 2022-11-14 at 9 07 05 PM" src="https://user-images.githubusercontent.com/90567442/201808902-f0dac99e-d0fa-4471-b765-a40fb4051ced.png">
 
