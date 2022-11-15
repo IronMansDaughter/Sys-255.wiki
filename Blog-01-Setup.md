@@ -4,6 +4,8 @@ IP Address:
 
 10.0.5.6 - DNS
 
+10.0.5.2 - Default Gateway
+
 Steps:
 
 `Use nmtui to set the ip addresses` 
