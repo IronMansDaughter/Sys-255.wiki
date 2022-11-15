@@ -39,3 +39,7 @@ Maybe test by going on blog01 and typing http://blog01-janelle
 sudo yum install -y php
 
 <img width="762" alt="Screen Shot 2022-11-14 at 9 32 02 PM" src="https://user-images.githubusercontent.com/90567442/201812134-ad939636-8d17-4347-9342-861d6db6d6db.png">
+
+![image](https://user-images.githubusercontent.com/90567442/201817911-99b0e1f6-d433-47d3-8a24-3e9b98ff293d.png)
+
+Link: https://www.youtube.com/watch?v=gFcRtGhblP0
