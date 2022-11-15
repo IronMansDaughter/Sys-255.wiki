@@ -34,3 +34,5 @@ Maybe test by going on blog01 and typing http://blog01-janelle
 
 
 `- Adding the content management system`
+
+sudo yum install -y php
