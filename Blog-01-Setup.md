@@ -20,6 +20,7 @@ Check AD02 to see if the blog02 was added correctly
 
 <img width="647" alt="Screen Shot 2022-11-14 at 9 10 44 PM" src="https://user-images.githubusercontent.com/90567442/201809404-34dd8048-ca31-496c-a40d-7048a5e8e31e.png">
 
+
 `Setting up the Apache Server`
 
 - Command: "sudo yum install httpd"
@@ -33,6 +34,6 @@ Use systemctl to enable and start httpd.
 Maybe test by going on blog01 and typing http://blog01-janelle
 
 
-`- Adding the content management system`
+`Adding the content management system`
 
 sudo yum install -y php
