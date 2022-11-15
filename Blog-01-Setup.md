@@ -6,11 +6,11 @@ IP Address:
 
 Steps:
 
-    `- Use nmtui to set the ip addresses` 
+`- Use nmtui to set the ip addresses` 
 
-    `- Make the reverse records in the DNS in the server manager (AAA Records)`
+`- Make the reverse records in the DNS in the server manager (AAA Records)`
 
-    `- Join the Domain `
+`- Join the Domain `
 
 <img width="623" alt="Screen Shot 2022-11-14 at 9 07 05 PM" src="https://user-images.githubusercontent.com/90567442/201808902-f0dac99e-d0fa-4471-b765-a40fb4051ced.png">
 
@@ -20,7 +20,7 @@ Check AD02 to see if the blog02 was added correctly
 
 <img width="647" alt="Screen Shot 2022-11-14 at 9 10 44 PM" src="https://user-images.githubusercontent.com/90567442/201809404-34dd8048-ca31-496c-a40d-7048a5e8e31e.png">
 
-    `- Command: "sudo yum install httpd"`
+`- Command: "sudo yum install httpd"`
 
 <img width="501" alt="Screen Shot 2022-11-14 at 8 31 46 PM" src="https://user-images.githubusercontent.com/90567442/201804566-59e5572f-42c4-4d0b-ad94-f62be567b377.png">
 
@@ -31,4 +31,4 @@ Use systemctl to enable and start httpd.
 Maybe test by going on blog01 and typing http://blog01-janelle
 
 
-    - Adding the content management system
+`- Adding the content management system`
